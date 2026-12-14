@@ -32,8 +32,8 @@ A interface usa WPF e componentes nativos do Windows. Sem navegador embarcado, s
 
 Você precisa de **Windows 10 ou 11 x64**, **.NET Framework 4.8**, Discord desktop e um arquivo WireGuard `.conf` gerado na sua conta Proton VPN.
 
-1. Na [release atual](../../releases/latest), baixe **`Callrift-Setup-1.4.0.exe`** para instalar. Ele cria o atalho no menu Iniciar e aparece na lista de aplicativos do Windows. O atalho na área de trabalho é opcional.
-2. Abra o Callrift pelo menu Iniciar. Se preferir usar sem instalar, baixe **`Callrift-1.4.0-Windows-x64.zip`**, extraia a pasta inteira e abra `Callrift.exe`. Mantenha `engine` e `ActivityHost.exe` junto dele.
+1. Na [release atual](../../releases/latest), baixe o instalador **`Callrift-Setup-<versão>.exe`** para instalar. Ele cria o atalho no menu Iniciar e aparece na lista de aplicativos do Windows. O atalho na área de trabalho é opcional.
+2. Abra o Callrift pelo menu Iniciar. Se preferir usar sem instalar, baixe o ZIP portátil **`Callrift-<versão>-Windows-x64.zip`** da mesma release, extraia a pasta inteira e abra `Callrift.exe`. Mantenha `engine` e `ActivityHost.exe` junto dele.
 3. Clique em **Gerar .conf na Proton VPN**. Na Proton, abra **Downloads → WireGuard configuration**, escolha um servidor e baixe o arquivo. Veja o [guia oficial da Proton](https://protonvpn.com/support/wireguard-configurations).
 4. Use **Importar .conf**, selecione o perfil e clique em **Conectar VPN**. O Windows pedirá autorização para criar o túnel.
 5. Se o Discord estiver aberto, o Callrift pedirá permissão para reiniciá-lo. Autorizar interrompe a chamada atual e reabre o mesmo canal do Discord com novas conexões.
